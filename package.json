@@ -1,0 +1,7 @@
+{
+  "name": "gestion-pedidos",
+  "version": "1.0.0",
+  "description": "App de práctica — Pruebas y Depuración de Software (FS105)",
+  "scripts": { "test": "jest" },
+  "devDependencies": { "jest": "^29.0.0" }
+}

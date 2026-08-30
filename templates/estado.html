@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Estado del pedido</title></head>
+<body>
+  <h1>Consultar estado de un pedido</h1>
+  <nav><a href="/">Volver a crear pedido</a></nav>
+  <form method="get">
+    <p><label for="id">Número de pedido</label> <input id="id" name="id" type="number" min="1"></p>
+    <button type="submit">Consultar</button>
+  </form>
+  {% if resultado %}<p role="status">El pedido {{ id_pedido }} está: <strong>{{ resultado }}</strong></p>{% endif %}
+  {% if error %}<p role="alert">Error: {{ error }}</p>{% endif %}
+</body>
+</html>
